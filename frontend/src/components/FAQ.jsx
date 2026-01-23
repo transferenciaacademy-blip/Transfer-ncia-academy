@@ -88,7 +88,7 @@ const FAQ = () => {
             Ainda tem dúvidas? Estamos aqui para ajudar!
           </p>
           <button
-            onClick={() => window.open('https://wa.me/5517996712860?text=Olá! Tenho uma dúvida sobre a Transferência Academy', '_blank')}
+            onClick={() => window.open('https://wa.me/5517976045242?text=Olá! Tenho uma dúvida sobre a Transferência Academy', '_blank')}
             className="bg-[#D4A017] hover:bg-[#B8900F] text-[#0A1A40] font-bold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 inline-flex items-center gap-2"
           >
             <HelpCircle className="w-5 h-5" />

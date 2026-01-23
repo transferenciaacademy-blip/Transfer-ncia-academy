@@ -102,7 +102,7 @@ const ComoFunciona = () => {
         {/* CTA */}
         <div className="text-center mt-16">
           <button
-            onClick={() => window.open('https://wa.me/5511999999999?text=Olá! Quero começar minha preparação agora', '_blank')}
+            onClick={() => window.open('https://transferenciaacademy.classbuild.com/payments/classpay-asaas/purchase/transferencia-academy', '_blank')}
             className="bg-[#D4A017] hover:bg-[#B8900F] text-[#0A1A40] font-bold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-xl inline-flex items-center gap-2"
           >
             <UserPlus className="w-5 h-5" />
