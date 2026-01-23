@@ -6,8 +6,11 @@ import CrossedBanners from "./components/CrossedBanners";
 import Sobre from "./components/Sobre";
 import ComoFunciona from "./components/ComoFunciona";
 import DepoimentosVideos from "./components/DepoimentosVideos";
+import Identificacao from "./components/Identificacao";
 import Diferenciais from "./components/Diferenciais";
+import Oportunidades from "./components/Oportunidades";
 import CTA from "./components/CTA";
+import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 
 const Home = () => {
@@ -16,7 +19,7 @@ const Home = () => {
     "Sua aprovação começa aqui - Método comprovado por centenas de alunos",
     "Transforme seu futuro - Prepare-se para a transferência em Medicina",
     "Realize seu sonho de estudar Medicina nas melhores universidades",
-    "120+ alunos aprovados - Junte-se aos vencedores",
+    "120+ alunos na Transferência Academy - Junte-se aos vencedores",
   ];
 
   const ctaMessages1 = [
@@ -45,15 +48,18 @@ const Home = () => {
         />
       </div>
       <Sobre />
+      <Identificacao />
       <ComoFunciona />
       <DepoimentosVideos />
       <Diferenciais />
+      <Oportunidades />
       {/* Faixas cruzadas entre Diferenciais e CTA */}
       <CrossedBanners 
         messages1={ctaMessages1}
         messages2={ctaMessages2}
       />
       <CTA />
+      <FAQ />
       <Footer />
     </div>
   );

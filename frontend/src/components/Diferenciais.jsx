@@ -1,15 +1,58 @@
 import React from 'react';
-import { mockDiferenciais } from '../mock';
-import { GraduationCap, BookOpen, Users, FileCheck } from 'lucide-react';
-
-const iconMap = {
-  GraduationCap: GraduationCap,
-  BookOpen: BookOpen,
-  Users: Users,
-  FileCheck: FileCheck,
-};
+import { Video, FileText, FolderOpen, Calendar, MessageCircle, FileCheck, Target, RefreshCw } from 'lucide-react';
 
 const Diferenciais = () => {
+  const diferenciais = [
+    {
+      id: 1,
+      icon: Video,
+      titulo: "Mentorias Gravadas",
+      descricao: "Assista as aulas estratégicas sobre os segredos da transferência. Como funciona, como estudar, onde focar e como começar.",
+    },
+    {
+      id: 2,
+      icon: FileText,
+      titulo: "Material Didático Exclusivo",
+      descricao: "PDFs, resumos e mapas mentais focados em transferência",
+    },
+    {
+      id: 3,
+      icon: FolderOpen,
+      titulo: "Banco com Editais",
+      descricao: "Acesso a todos os editais e provas anteriores organizados",
+    },
+    {
+      id: 4,
+      icon: Calendar,
+      titulo: "Cronograma Personalizado",
+      descricao: "Aprenda a criar um plano de estudos adaptado à sua rotina e objetivos",
+    },
+    {
+      id: 5,
+      icon: MessageCircle,
+      titulo: "Suporte Direto",
+      descricao: "Tire dúvidas e receba orientação durante toda preparação",
+    },
+    {
+      id: 6,
+      icon: FileCheck,
+      titulo: "Simulados Reais",
+      descricao: "Pratique com questões no formato das provas de transferência",
+    },
+    {
+      id: 7,
+      icon: Target,
+      titulo: "Estratégias de Prova",
+      descricao: "Técnicas específicas para maximizar sua pontuação",
+    },
+    {
+      id: 8,
+      icon: RefreshCw,
+      titulo: "Atualizações Constantes",
+      descricao: "Novos editais e materiais adicionados regularmente",
+    },
+  ];
+
   return (
     <section className="py-20 bg-white pb-0 relative z-10">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -28,8 +71,8 @@ const Diferenciais = () => {
 
         {/* Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
-          {mockDiferenciais.map((diferencial, index) => {
-            const IconComponent = iconMap[diferencial.icon];
+          {diferenciais.map((diferencial, index) => {
+            const IconComponent = diferencial.icon;
             return (
               <div
                 key={diferencial.id}
@@ -52,7 +95,7 @@ const Diferenciais = () => {
                   <h3 className="text-xl font-bold text-[#0A1A40] mb-3 text-center">
                     {diferencial.titulo}
                   </h3>
-                  <p className="text-gray-600 text-center leading-relaxed">
+                  <p className="text-gray-600 text-center leading-relaxed text-sm">
                     {diferencial.descricao}
                   </p>
                 </div>
@@ -75,10 +118,10 @@ const Diferenciais = () => {
                   Metodologia testada e aprovada
                 </h3>
                 <p className="text-xl text-gray-200 mb-6">
-                  Nossa abordagem de ensino é baseada em anos de experiência e centenas de aprovações nas melhores universidades do Brasil.
+                  Nossa abordagem de ensino é baseada em anos de experiência e preparação específica para transferências de Medicina nas melhores universidades do Brasil.
                 </p>
                 <button
-                  onClick={() => window.open('https://wa.me/5511999999999?text=Olá! Quero conhecer a metodologia', '_blank')}
+                  onClick={() => window.open('https://wa.me/5517996712860?text=Olá! Quero conhecer a metodologia', '_blank')}
                   className="bg-[#D4A017] hover:bg-[#B8900F] text-[#0A1A40] font-bold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105"
                 >
                   Conheça Nossa Metodologia

@@ -58,7 +58,7 @@ const Hero = () => {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-2 gap-6 mt-16 animate-fade-in animation-delay-600">
             {[
-              { valor: '120+', label: 'Alunos Aprovados' },
+              { valor: '120+', label: 'Alunos' },
               { valor: '200+', label: 'Universidades' },
             ].map((stat, index) => (
               <div key={index} className="text-center">

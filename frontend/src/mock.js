@@ -157,6 +157,6 @@ export const mockComoFunciona = [
 ];
 
 export const mockEstatisticas = [
-  { valor: "120+", label: "Alunos Aprovados" },
+  { valor: "120+", label: "Alunos" },
   { valor: "200+", label: "Universidades" },
 ];

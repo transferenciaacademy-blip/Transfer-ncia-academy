@@ -46,8 +46,8 @@ const Sobre = () => {
                   <Award className="w-8 h-8 text-white" />
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-[#0A1A40]">95%</div>
-                  <div className="text-sm text-gray-600">Taxa de Aprovação</div>
+                  <div className="text-3xl font-bold text-[#0A1A40]">120+</div>
+                  <div className="text-sm text-gray-600">Alunos</div>
                 </div>
               </div>
             </div>
@@ -65,7 +65,7 @@ const Sobre = () => {
               A <span className="font-bold text-[#0A1A40]">Transferência Academy</span> é a primeira e maior plataforma especializada em preparação para transferências de Medicina do Brasil.
             </p>
             <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-              Nossa missão é tornar acessível o sonho de estudar Medicina nas melhores universidades do país. Com uma equipe de professores altamente qualificados e um método de ensino comprovadamente eficaz, já ajudamos centenas de alunos a conquistarem suas vagas nas instituições mais concorridas.
+              Nossa missão é tornar acessível o sonho de estudar Medicina nas melhores universidades do país. Com uma equipe de professores altamente qualificados e um método de ensino comprovadamente eficaz, já ajudamos mais de 120 alunos a conquistarem suas vagas nas instituições mais concorridas.
             </p>
 
             {/* Features Grid */}

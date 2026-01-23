@@ -28,9 +28,19 @@ const CTA = () => {
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
                 Pronto para conquistar sua vaga em Medicina?
               </h2>
-              <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-xl md:text-2xl text-gray-300 mb-4 max-w-3xl mx-auto leading-relaxed">
                 Não perca mais tempo! Garanta sua vaga na próxima turma e comece sua jornada rumo à faculdade de Medicina dos seus sonhos.
               </p>
+              
+              {/* Preço */}
+              <div className="mb-8">
+                <div className="text-5xl md:text-6xl font-bold text-[#D4A017]">
+                  R$ 1.800
+                </div>
+                <div className="text-lg text-gray-400 mt-2">
+                  Investimento único
+                </div>
+              </div>
 
               {/* Benefits */}
               <div className="grid md:grid-cols-3 gap-6 mb-10 max-w-3xl mx-auto">
@@ -60,11 +70,7 @@ const CTA = () => {
               <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                  <span>500+ alunos aprovados</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                  <span>Avaliação 4.9/5</span>
+                  <span>120+ alunos</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full"></div>
