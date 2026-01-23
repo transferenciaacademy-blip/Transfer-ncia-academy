@@ -103,33 +103,6 @@ const Diferenciais = () => {
             );
           })}
         </div>
-
-        {/* Bottom Image Section */}
-        <div className="mt-20 relative rounded-3xl overflow-hidden max-w-6xl mx-auto">
-          <img
-            src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66"
-            alt="Sala de aula profissional"
-            className="w-full h-[400px] object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A1A40]/90 to-[#0A1A40]/70 flex items-center">
-            <div className="container mx-auto px-8">
-              <div className="max-w-2xl">
-                <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
-                  Metodologia testada e aprovada
-                </h3>
-                <p className="text-xl text-gray-200 mb-6">
-                  Nossa abordagem de ensino é baseada em anos de experiência e preparação específica para transferências de Medicina nas melhores universidades do Brasil.
-                </p>
-                <button
-                  onClick={() => window.open('https://wa.me/5517996712860?text=Olá! Quero conhecer a metodologia', '_blank')}
-                  className="bg-[#D4A017] hover:bg-[#B8900F] text-[#0A1A40] font-bold px-8 py-4 rounded-lg transition-all duration-300 hover:scale-105"
-                >
-                  Conheça Nossa Metodologia
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

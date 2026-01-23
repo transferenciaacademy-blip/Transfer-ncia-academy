@@ -70,11 +70,11 @@ const CTA = () => {
               <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                  <span>120+ alunos</span>
+                  <span>Suporte dedicado</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                  <span>Suporte dedicado</span>
+                  <span>Início imediato</span>
                 </div>
               </div>
             </div>

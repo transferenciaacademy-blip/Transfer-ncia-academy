@@ -54,7 +54,7 @@ const DepoimentosVideos = () => {
 
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Veja o que nossos alunos aprovados em Medicina têm a dizer sobre a Transferência Academy
+            Veja o que nossos alunos têm a dizer sobre a Transferência Academy
           </p>
         </div>
 
@@ -85,16 +85,6 @@ const DepoimentosVideos = () => {
                             Seu navegador não suporta a tag de vídeo.
                           </video>
                         </div>
-
-                        {/* Video Info */}
-                        <div className="p-4 bg-gradient-to-br from-gray-50 to-white">
-                          <h3 className="text-lg font-bold text-[#0A1A40] mb-1">
-                            {video.nome}
-                          </h3>
-                          <p className="text-sm text-gray-600">
-                            {video.descricao}
-                          </p>
-                        </div>
                       </CardContent>
                     </Card>
                   </div>
@@ -108,20 +98,6 @@ const DepoimentosVideos = () => {
           {/* Mobile Navigation Hint */}
           <div className="md:hidden text-center mt-6 text-sm text-gray-500">
             👈 Deslize para ver mais depoimentos 👉
-          </div>
-        </div>
-
-        {/* Bottom Stats */}
-        <div className="mt-16 bg-[#0A1A40] rounded-3xl p-8 md:p-12 max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8 text-center">
-            <div>
-              <div className="text-5xl font-bold text-[#D4A017] mb-2">120+</div>
-              <div className="text-white">Alunos da Transferência</div>
-            </div>
-            <div>
-              <div className="text-5xl font-bold text-[#D4A017] mb-2">200+</div>
-              <div className="text-white">Universidades</div>
-            </div>
           </div>
         </div>
       </div>

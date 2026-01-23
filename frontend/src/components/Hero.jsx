@@ -56,14 +56,14 @@ const Hero = () => {
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-2 gap-6 mt-16 animate-fade-in animation-delay-600">
+          <div className="flex items-center justify-center gap-16 md:gap-24 mt-16 animate-fade-in animation-delay-600">
             {[
               { valor: '120+', label: 'Alunos' },
               { valor: '200+', label: 'Universidades' },
             ].map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-4xl font-bold text-[#D4A017] mb-2">{stat.valor}</div>
-                <div className="text-sm text-gray-300">{stat.label}</div>
+                <div className="text-5xl md:text-6xl font-bold text-[#D4A017] mb-2">{stat.valor}</div>
+                <div className="text-base text-gray-300">{stat.label}</div>
               </div>
             ))}
           </div>

@@ -88,7 +88,7 @@ const Identificacao = () => {
               Se você se identificou, não está sozinho
             </h3>
             <p className="text-xl text-gray-300 mb-6">
-              Centenas de alunos já transformaram essa realidade com a Transferência Academy
+              Muitos alunos já iniciaram sua transformação com a Transferência Academy
             </p>
             <button
               onClick={() => window.open('https://transferenciaacademy.classbuild.com/payments/classpay-asaas/purchase/transferencia-academy', '_blank')}

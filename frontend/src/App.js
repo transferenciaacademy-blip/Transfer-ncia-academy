@@ -16,10 +16,10 @@ import Footer from "./components/Footer";
 const Home = () => {
   const heroMessages = [
     "Conquiste sua vaga em Medicina na universidade dos seus sonhos",
-    "Sua aprovação começa aqui - Método comprovado por centenas de alunos",
+    "Sua aprovação começa aqui - Método comprovado",
     "Transforme seu futuro - Prepare-se para a transferência em Medicina",
     "Realize seu sonho de estudar Medicina nas melhores universidades",
-    "120+ alunos na Transferência Academy - Junte-se aos vencedores",
+    "A melhor preparação para transferência em Medicina",
   ];
 
   const ctaMessages1 = [
@@ -30,7 +30,6 @@ const Home = () => {
 
   const ctaMessages2 = [
     "Investimento que transforma vidas - Sua aprovação vale cada esforço",
-    "Método exclusivo e comprovado - Resultados garantidos",
     "Não deixe para depois - Sua vaga em Medicina te espera",
   ];
 
