@@ -4,7 +4,7 @@ import { ArrowRight, Sparkles } from 'lucide-react';
 
 const Hero = () => {
   const handleCTA = () => {
-    window.open('https://transferenciaacademy.classbuild.com/payments/classpay-asaas/purchase/transferencia-academy-2', '_blank');
+    window.open('https://transferenciaacademy.classbuild.com/payments/classpay-asaas/purchase/transferencia-academy', '_blank');
   };
 
   return (
@@ -56,12 +56,10 @@ const Hero = () => {
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 animate-fade-in animation-delay-600">
+          <div className="grid grid-cols-2 md:grid-cols-2 gap-6 mt-16 animate-fade-in animation-delay-600">
             {[
-              { valor: '500+', label: 'Alunos Aprovados' },
-              { valor: '50+', label: 'Universidades' },
-              { valor: '95%', label: 'Satisfação' },
-              { valor: '24/7', label: 'Suporte' },
+              { valor: '120+', label: 'Alunos Aprovados' },
+              { valor: '200+', label: 'Universidades' },
             ].map((stat, index) => (
               <div key={index} className="text-center">
                 <div className="text-4xl font-bold text-[#D4A017] mb-2">{stat.valor}</div>

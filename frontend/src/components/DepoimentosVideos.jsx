@@ -113,18 +113,14 @@ const DepoimentosVideos = () => {
 
         {/* Bottom Stats */}
         <div className="mt-16 bg-[#0A1A40] rounded-3xl p-8 md:p-12 max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-8 text-center">
+          <div className="grid md:grid-cols-2 gap-8 text-center">
             <div>
-              <div className="text-5xl font-bold text-[#D4A017] mb-2">500+</div>
+              <div className="text-5xl font-bold text-[#D4A017] mb-2">120+</div>
               <div className="text-white">Alunos Aprovados em Medicina</div>
             </div>
             <div>
-              <div className="text-5xl font-bold text-[#D4A017] mb-2">50+</div>
+              <div className="text-5xl font-bold text-[#D4A017] mb-2">200+</div>
               <div className="text-white">Universidades</div>
-            </div>
-            <div>
-              <div className="text-5xl font-bold text-[#D4A017] mb-2">4.9/5</div>
-              <div className="text-white">Avaliação Média</div>
             </div>
           </div>
         </div>

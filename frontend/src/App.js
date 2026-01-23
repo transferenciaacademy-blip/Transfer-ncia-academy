@@ -16,7 +16,7 @@ const Home = () => {
     "Sua aprovação começa aqui - Método comprovado por centenas de alunos",
     "Transforme seu futuro - Prepare-se para a transferência em Medicina",
     "Realize seu sonho de estudar Medicina nas melhores universidades",
-    "500+ alunos aprovados - Junte-se aos vencedores",
+    "120+ alunos aprovados - Junte-se aos vencedores",
   ];
 
   const ctaMessages1 = [
