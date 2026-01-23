@@ -87,7 +87,7 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-[#D4A017] flex-shrink-0 mt-0.5" />
-                <a href="tel:+5511999999999" className="text-gray-300 hover:text-[#D4A017] transition-colors duration-300">(17) 99671-2860 
+                <a href="tel:+5511999999999" className="text-gray-300 hover:text-[#D4A017] transition-colors duration-300">(17) 97604-5242
 
                 </a>
               </li>
